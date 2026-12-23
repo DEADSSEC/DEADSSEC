@@ -3,4 +3,4 @@
 <tr>
 <td align="center">
   
-<img src="Untitled167_20261223182917.jpeg" width="60%">
+<img src="Untitled167_20261223182917.jpeg" width="70%">
